@@ -1,0 +1,128 @@
+    /* h1 {
+        color: blue;
+        background-color: aliceblue;
+        font-size: 100px;
+        font-style: italic;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    } */
+/* 
+
+element selector
+ h1{
+    color: aqua;
+ }
+ h2{
+    color: aqua;
+ } */
+
+/* 
+ grouping selector
+ h1,h2{
+    color:aqua; 
+ } */
+
+
+/* 
+ universal selector   *
+*{
+    color: aqua;
+} */
+ 
+/* 
+class selector
+
+.heading1{
+    color: aqua;
+} */
+/*  
+ *{
+color: aqua;
+font-style: italic;
+ }
+
+ h2{
+    color: brown;
+    font-style:oblique;
+ }
+     */
+ 
+
+
+     p{
+        text-align: justify;
+     }
+    h5{ 
+text-align: center;
+ text-shadow: 1px 4px 40px blue;
+        color: black;
+        font-family: 'Courier New', Courier, monospace;
+        font-style: italic;
+        font-size: xx-large;
+    }
+    h6{
+        text-align: center;
+        text-shadow: 1px 5px 40px black;
+        color:rgb(49, 30, 1) ;
+        font-style: italic;
+        font-display: auto;
+        font-size: 50px;
+         font-weight: 100;
+         /* te */
+         
+    }
+.jee{
+    width: 500px;
+    height: 500px;
+    background-color: rgb(182, 52, 52);
+ border-radius: 50%;
+    border-top-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+     clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%);  
+
+border-top: 20px solid black;
+border-bottom:20px solid aqua;
+border-left: 10px solid goldenrod;
+border-right: 10px solid green;
+     border:  dotted 20px black; 
+
+
+    border-style:solid;
+    border-width: 20px; 
+
+}
+
+.hye{
+
+border-radius: 50%; 
+    width: 250px;
+    height: 250px;
+    background-color: rgb(39, 104, 160);
+border-top-right-radius: 10px;
+clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  
+
+}
+
+
+.lelo{
+
+
+width: 500px;
+height: 500px;
+background-color: aqua;
+
+clip-path: polygon(83% 8%, 18% 25%, 19% 90%, 84% 85%, 41% 73%, 80% 54%, 52% 50%, 83% 37%, 38% 41%, 78% 28%, 59% 31%, 100% 16%, 73% 19%, 93% 9%);
+
+}
+.janam{
+
+border-radius: 50%;
+width: 350px;
+height: 350px;
+background-color: black;
+clip-path: polygon(28% 27%, 73% 13%, 56% 74%, 70% 60%, 46% 17%, 71% 31%, 65% 13%);
+
+}

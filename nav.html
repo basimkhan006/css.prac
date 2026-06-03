@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        nav{
+            width: 100%;
+            height: 80px;
+            background-color: rgb(221, 112, 10);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .d1{
+            width: 20%;
+            height: 60px;
+            /* background-color: aqua; */
+           
+        }
+        .d2{
+            width: 30%;
+            height: 60px;
+            /* background-color: aqua; */
+             display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .d3{
+            width: 30%;
+            height: 60px;
+            /* background-color: aqua; */
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+        .d1 img{
+            width: 210px;
+        }
+        .d2 input{
+            width: 500px;
+            height: 40px;
+            border-radius: 20px;
+            /* padding-left: 20px; */
+            text-indent: 30px;
+            font-size: 20px;
+
+        }
+        input::placeholder{
+            font-size: 20px;
+        }
+        .sp{
+            font-size: 25px;
+            color: white;
+        }
+        .d3 button{
+            background-color: white;
+            color: black;
+            width: 140px;
+            height: 50px;
+            border-radius: 40px;
+        }
+        button:hover{
+            background-color: rgb(189, 187, 187);
+            color: white;
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <nav>
+        <div class="d1">
+            <img src="https://lzd-img-global.slatic.net/us/domino/3b870cb043c7f8a9741cbf66329e294e.png" alt="">
+        </div>
+        <div class="d2">
+            <input type="search" placeholder="Enter Your Text">
+        </div>
+        <div class="d3">
+            <span class="sp">Home</span>
+            <span class="sp">About Us</span>
+            <span class="sp">Contact Us</span>
+            <button class="sp">Sign In</button>
+        </div>
+    </nav>
+
+</body>
+</html>
